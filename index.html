@@ -1,0 +1,819 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- EDIT YOUR SEO METADATA HERE -->
+    <title>Bhumi| Data Analyst Portfolio</title>
+    <meta name="description" content="Data Analyst specializing in SQL, Python, Power BI, Tableau, and Excel. Turning complex datasets into actionable business insights.">
+    <meta name="keywords" content="Data Analyst, SQL, Python, Power BI, Tableau, Excel, Data Visualization, Portfolio">
+    <meta name="author" content="Your Name">
+
+    <!-- Google Fonts: Plus Jakarta Sans & JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons (Free CDN) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Link to Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Background Ambient Glow Effects -->
+    <div class="bg-glow glow-1"></div>
+    <div class="bg-glow glow-2"></div>
+
+    <!-- ==========================================
+         NAVIGATION BAR
+         ========================================== -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <!-- EDIT YOUR LOGO / BRAND NAME HERE -->
+            <a href="#home" class="logo">
+                <span class="logo-bracket">&lt;</span>YourName<span class="logo-accent">.Data</span><span class="logo-bracket">/&gt;</span>
+            </a>
+
+            <nav class="nav-links" id="nav-links">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#education" class="nav-link">Education</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <!-- EDIT RESUME FILE PATH IF NEEDED -->
+                <a href="resume.pdf" download class="btn btn-sm btn-outline">
+                    <i class="fa-solid fa-download"></i> Resume
+                </a>
+                <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- ==========================================
+             1. HOME / HERO SECTION
+             ========================================== -->
+        <section id="home" class="hero section">
+            <div class="container hero-container">
+                <div class="hero-content reveal">
+                    <div class="status-badge">
+                        <span class="status-dot"></span> Open to Data Analyst Roles
+                    </div>
+
+                    <!-- EDIT YOUR NAME HERE -->
+                    <h1 class="hero-title">
+                        Hi, I'm <span class="gradient-text">Bhumi</span>
+                    </h1>
+
+                    <!-- EDIT YOUR TITLE & TYPING EFFECT (Typing words are edited in script.js) -->
+                    <h2 class="hero-subtitle">
+                        Data Analyst | <span id="typing-text" class="typing-text"></span><span class="cursor">|</span>
+                    </h2>
+
+                    <!-- EDIT YOUR SHORT PROFESSIONAL INTRO HERE -->
+                    <p class="hero-description">
+                        Transforming raw, complex datasets into clear, actionable business intelligence. Experienced in building automated dashboards, predictive models, and scalable SQL pipelines that drive strategic decision-making.
+                    </p>
+
+                    <!-- CORE TECH BADGES -->
+                    <div class="hero-pills">
+                        <span class="tech-pill"><i class="fa-solid fa-database"></i> SQL</span>
+                        <span class="tech-pill"><i class="fa-brands fa-python"></i> Python</span>
+                        <span class="tech-pill"><i class="fa-solid fa-chart-column"></i> Power BI</span>
+                        <span class="tech-pill"><i class="fa-solid fa-file-excel"></i> Excel</span>
+                    </div>
+
+                    <!-- CALL TO ACTION BUTTONS -->
+                    <div class="hero-cta">
+                        <a href="#projects" class="btn btn-primary">
+                            View My Projects <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                        <!-- MAKE SURE resume.pdf IS IN YOUR ROOT FOLDER -->
+                        <a href="resume.pdf" download="Your_Name_Data_Analyst_Resume.pdf" class="btn btn-glass">
+                            <i class="fa-solid fa-file-arrow-down"></i> Download Resume
+                        </a>
+                    </div>
+
+                    <!-- EDIT YOUR SOCIAL LINKS HERE -->
+                    <div class="hero-socials">
+                        <a href="https://linkedin.com/in/yourprofile" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="social-icon">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+                        <a href="https://github.com/yourusername" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="social-icon">
+                            <i class="fa-brands fa-github"></i>
+                        </a>
+                        <a href="mailto:your.email@example.com" aria-label="Email" class="social-icon">
+                            <i class="fa-solid fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- PROFILE PHOTOGRAPH CONTAINER -->
+                <div class="hero-image-wrapper reveal">
+                    <div class="profile-card glass-card">
+                        <div class="profile-glow"></div>
+                        <!-- REPLACE images/profile.jpg WITH YOUR ACTUAL PHOTO -->
+                        <img src="f64c5bdc-26aa-418d-b121-5d098638bff2.jpeg" alt="Your Name - Data Analyst" class="profile-img">
+                        
+                        <!-- FLOATING METRIC BADGES (EDITABLE) -->
+                        <div class="floating-badge badge-top">
+                            <i class="fa-solid fa-chart-line"></i>
+                            <div>
+                                <strong>7+ Projects</strong>
+                                <span>End-to-End Analytics</span>
+                            </div>
+                        </div>
+                        <div class="floating-badge badge-bottom">
+                            <i class="fa-solid fa-magnifying-glass-chart"></i>
+                            <div>
+                                <strong>Data-Driven</strong>
+                                <span>Insight Specialist</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             2. ABOUT ME SECTION
+             ========================================== -->
+        <section id="about" class="about section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag">Get To Know Me</span>
+                    <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+                </div>
+
+                <div class="about-grid">
+                    <!-- LEFT COLUMN: NARRATIVE -->
+                    <div class="about-text glass-card reveal">
+                        <h3>Turning Numbers Into Strategic Narratives</h3>
+                        <!-- EDIT YOUR ABOUT PARAGRAPHS HERE -->
+                        <p>
+                            I am a detail-oriented Data Analyst with a strong foundation in statistical analysis, data wrangling, and business intelligence. My passion lies in uncovering hidden patterns within messy datasets and translating them into visual stories that stakeholders can act upon immediately.
+                        </p>
+                        <p>
+                            Whether optimizing supply chain efficiency, analyzing customer churn, or automating monthly KPI reports, I combine technical precision with a deep understanding of business objectives.
+                        </p>
+
+                        <!-- EDIT YOUR KEY HIGHLIGHTS HERE -->
+                        <div class="about-highlights">
+                            <div class="highlight-item">
+                                <i class="fa-solid fa-bullseye"></i>
+                                <div>
+                                    <h4>Career Goal</h4>
+                                    <p>To leverage advanced analytics and BI storytelling to help data-forward organizations scale revenue and optimize operations.</p>
+                                </div>
+                            </div>
+                            <div class="highlight-item">
+                                <i class="fa-solid fa-brain"></i>
+                                <div>
+                                    <h4>Analytical Mindset</h4>
+                                    <p>Structured root-cause problem solver experienced in hypothesis testing, KPI definition, and anomaly detection.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- RIGHT COLUMN: QUICK STATS & EDUCATION SNAPSHOT -->
+                    <div class="about-cards reveal">
+                        <div class="stat-box glass-card">
+                            <div class="stat-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                            <!-- EDIT YOUR DEGREE SNAPSHOT HERE -->
+                            <h4>Education</h4>
+                            <p class="stat-main">B.S. in Data Science / Statistics</p>
+                            <span class="stat-sub">Your University Name</span>
+                        </div>
+
+                        <div class="stat-box glass-card">
+                            <div class="stat-icon"><i class="fa-solid fa-layer-group"></i></div>
+                            <h4>Core Stack</h4>
+                            <p class="stat-main">SQL, Python, Power BI, Tableau</p>
+                            <span class="stat-sub">Full-Stack Analytics Workflow</span>
+                        </div>
+
+                        <div class="stat-box glass-card">
+                            <div class="stat-icon"><i class="fa-solid fa-lightbulb"></i></div>
+                            <h4>Focus Areas</h4>
+                            <p class="stat-main">BI Dashboards, EDA & ETL</p>
+                            <span class="stat-sub">Actionable Business Insights</span>
+                        </div>
+
+                        <div class="stat-box glass-card">
+                            <div class="stat-icon"><i class="fa-solid fa-location-dot"></i></div>
+                            <!-- EDIT YOUR LOCATION / AVAILABILITY HERE -->
+                            <h4>Location</h4>
+                            <p class="stat-main">Your City, Country</p>
+                            <span class="stat-sub">Open to Remote & Relocation</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             3. TECHNICAL SKILLS SECTION
+             ========================================== -->
+        <section id="skills" class="skills section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag">Core Competencies</span>
+                    <h2 class="section-title">Technical <span class="gradient-text">Skills</span></h2>
+                    <p class="section-desc">Tools, languages, and methodologies I use to extract, clean, analyze, and visualize data.</p>
+                </div>
+
+                <!-- EDIT SKILL PERCENTAGES OR DESCRIPTIONS BELOW -->
+                <div class="skills-grid">
+                    <!-- SKILL 1: SQL -->
+                    <div class="skill-card glass-card reveal">
+                        <div class="skill-header">
+                            <div class="skill-icon"><i class="fa-solid fa-database"></i></div>
+                            <span class="skill-level">95%</span>
+                        </div>
+                        <h3>SQL</h3>
+                        <p>Complex Joins, CTEs, Window Functions, Subqueries, Query Optimization & Stored Procedures.</p>
+                        <div class="progress-bar"><div class="progress-fill" style="width: 95%;"></div></div>
+                    </div>
+
+                    <!-- SKILL 2: PYTHON -->
+                    <div class="skill-card glass-card reveal">
+                        <div class="skill-header">
+                            <div class="skill-icon"><i class="fa-brands fa-python"></i></div>
+                            <span class="skill-level">90%</span>
+                        </div>
+                        <h3>Python</h3>
+                        <p>Pandas, NumPy, Matplotlib, Seaborn, Scikit-Learn, Web Scraping & Automated ETL Scripts.</p>
+                        <div class="progress-bar"><div class="progress-fill" style="width: 90%;"></div></div>
+                    </div>
+
+                    <!-- SKILL 3: POWER BI -->
+                    <div class="skill-card glass-card reveal">
+                        <div class="skill-header">
+                            <div class="skill-icon"><i class="fa-solid fa-chart-column"></i></div>
+                            <span class="skill-level">92%</span>
+                        </div>
+                        <h3>Power BI</h3>
+                        <p>DAX Calculations, Power Query (M), Star Schema Data Modeling, Row-Level Security & KPI Reports.</p>
+                        <div class="progress-bar"><div class="progress-fill" style="width: 92%;"></div></div>
+                    </div>
+
+                    <!-- SKILL 4: EXCEL -->
+                    <div class="skill-card glass-card reveal">
+                        <div class="skill-header">
+                            <div class="skill-icon"><i class="fa-solid fa-file-excel"></i></div>
+                            <span class="skill-level">95%</span>
+                        </div>
+                        <h3>Advanced Excel</h3>
+                        <p>XLOOKUP, INDEX-MATCH, Pivot Tables, Power Pivot, Dynamic Arrays, Macros & Financial Modeling.</p>
+                        <div class="progress-bar"><div class="progress-fill" style="width: 95%;"></div></div>
+                    </div>
+
+                    <!-- SKILL 5: TABLEAU -->
+                    <div class="skill-card glass-card reveal">
+                        <div class="skill-header">
+                            <div class="skill-icon"><i class="fa-solid fa-chart-pie"></i></div>
+                            <span class="skill-level">88%</span>
+                        </div>
+                        <h3>Tableau</h3>
+                        <p>Interactive Dashboards, LOD Expressions, Calculated Fields, Parameters & Executive Storytelling.</p>
+                        <div class="progress-bar"><div class="progress-fill" style="width: 88%;"></div></div>
+                    </div>
+
+                    <!-- SKILL 6: DATA CLEANING -->
+                    <div class="skill-card glass-card reveal">
+                        <div class="skill-header">
+                            <div class="skill-icon"><i class="fa-solid fa-broom"></i></div>
+                            <span class="skill-level">94%</span>
+                        </div>
+                        <h3>Data Cleaning</h3>
+                        <p>Handling Missing Values, Deduplication, Outlier Detection, Data Normalization & Validation.</p>
+                        <div class="progress-bar"><div class="progress-fill" style="width: 94%;"></div></div>
+                    </div>
+
+                    <!-- SKILL 7: DATA VISUALIZATION -->
+                    <div class="skill-card glass-card reveal">
+                        <div class="skill-header">
+                            <div class="skill-icon"><i class="fa-solid fa-chart-area"></i></div>
+                            <span class="skill-level">92%</span>
+                        </div>
+                        <h3>Data Visualization</h3>
+                        <p>Dashboard UX/UI, Color Theory, Chart Selection, Executive Summaries & Actionable Storytelling.</p>
+                        <div class="progress-bar"><div class="progress-fill" style="width: 92%;"></div></div>
+                    </div>
+
+                    <!-- SKILL 8: EDA -->
+                    <div class="skill-card glass-card reveal">
+                        <div class="skill-header">
+                            <div class="skill-icon"><i class="fa-solid fa-magnifying-glass-chart"></i></div>
+                            <span class="skill-level">90%</span>
+                        </div>
+                        <h3>Exploratory Data Analysis</h3>
+                        <p>Statistical Hypothesis Testing, Correlation Analysis, Trend Forecasting & Cohort Segmentation.</p>
+                        <div class="progress-bar"><div class="progress-fill" style="width: 90%;"></div></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             4. MY PROJECTS SECTION (7 PROJECT CARDS)
+             ========================================== -->
+        <section id="projects" class="projects section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag">Portfolio Showcase</span>
+                    <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+                    <p class="section-desc">Real-world data analytics projects demonstrating end-to-end data cleaning, modeling, and business intelligence.</p>
+                </div>
+
+                <!-- OPTIONAL FILTER BUTTONS (Managed by script.js) -->
+                <div class="project-filters reveal">
+                    <button class="filter-btn active" data-filter="all">All Projects (7)</button>
+                    <button class="filter-btn" data-filter="powerbi">Power BI</button>
+                    <button class="filter-btn" data-filter="sql">SQL</button>
+                    <button class="filter-btn" data-filter="python">Python</button>
+                    <button class="filter-btn" data-filter="excel">Excel / Tableau</button>
+                </div>
+
+                <div class="projects-grid">
+                    
+                    <!-- ==========================================
+                         PROJECT 1 (EDITABLE)
+                         ========================================== -->
+                    <article class="project-card glass-card reveal" data-category="powerbi sql">
+                        <div class="project-img-box">
+                            <!-- YOUR UPLOADED SCREENSHOT 1 -->
+                            <img src="" alt="" loading="lazy">
+                            <div class="project-overlay">
+                                <button class="btn-preview" data-img="images/project1.png" title="View Full Screenshot">
+                                    <i class="fa-solid fa-expand"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <div class="project-tools">
+                                <span>Power BI</span>
+                                <span>SQL</span>
+                                <span>DAX</span>
+                            </div>
+                            <!-- EDIT PROJECT 1 TITLE -->
+                            <h3 class="project-title">E-Commerce Sales & Revenue Analytics Dashboard</h3>
+                            <!-- EDIT PROJECT 1 DESCRIPTION -->
+                            <p class="project-desc">
+                                Built an interactive executive dashboard analyzing 500K+ sales transactions across 4 regions to track revenue growth, profit margins, and product return rates.
+                            </p>
+                            <!-- EDIT KEY INSIGHT -->
+                            <div class="project-insight">
+                                <i class="fa-solid fa-bolt"></i>
+                                <span><strong>Key Insight:</strong> Identified top 15% high-churn SKUs, helping optimize inventory allocation and lift net margins by 8.4%.</span>
+                            </div>
+                            <!-- EDIT GITHUB & LIVE DEMO LINKS -->
+                            <div class="project-links">
+                                <a href="https://github.com/yourusername/project1" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
+                                    <i class="fa-brands fa-github"></i> GitHub
+                                </a>
+                                <a href="https://your-live-demo-link.com" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">
+                                    <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- ==========================================
+                         PROJECT 2 (EDITABLE)
+                         ========================================== -->
+                    <article class="project-card glass-card reveal" data-category="python sql">
+                        <div class="project-img-box">
+                            <!-- YOUR UPLOADED SCREENSHOT 2 -->
+                            <img src="images/project2.png" alt="Project 2 Screenshot" loading="lazy">
+                            <div class="project-overlay">
+                                <button class="btn-preview" data-img="images/project2.png" title="View Full Screenshot">
+                                    <i class="fa-solid fa-expand"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <div class="project-tools">
+                                <span>Python</span>
+                                <span>Pandas</span>
+                                <span>SQL</span>
+                            </div>
+                            <h3 class="project-title">Telecom Customer Churn Prediction & EDA</h3>
+                            <p class="project-desc">
+                                Conducted exploratory data analysis and built a logistic regression and random forest pipeline to identify customers at high risk of subscription cancellation.
+                            </p>
+                            <div class="project-insight">
+                                <i class="fa-solid fa-bolt"></i>
+                                <span><strong>Key Insight:</strong> Month-to-month contracts with fiber internet had a 42% churn rate; targeted retention offers reduced churn risk by 18%.</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/yourusername/project2" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
+                                    <i class="fa-brands fa-github"></i> GitHub
+                                </a>
+                                <a href="https://your-live-demo-link.com" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">
+                                    <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- ==========================================
+                         PROJECT 3 (EDITABLE)
+                         ========================================== -->
+                    <article class="project-card glass-card reveal" data-category="sql">
+                        <div class="project-img-box">
+                            <!-- YOUR UPLOADED SCREENSHOT 3 -->
+                            <img src="images/project3.png" alt="Project 3 Screenshot" loading="lazy">
+                            <div class="project-overlay">
+                                <button class="btn-preview" data-img="images/project3.png" title="View Full Screenshot">
+                                    <i class="fa-solid fa-expand"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <div class="project-tools">
+                                <span>PostgreSQL</span>
+                                <span>Window Functions</span>
+                                <span>CTEs</span>
+                            </div>
+                            <h3 class="project-title">Supply Chain & Logistics Bottleneck Analysis</h3>
+                            <p class="project-desc">
+                                Queried multi-table relational warehouse databases using complex SQL CTEs and window functions to evaluate supplier lead times and delivery SLA compliance.
+                            </p>
+                            <div class="project-insight">
+                                <i class="fa-solid fa-bolt"></i>
+                                <span><strong>Key Insight:</strong> Pinpointed 3 regional hubs causing 64% of late shipments, cutting average delivery delays by 2.1 days.</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/yourusername/project3" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
+                                    <i class="fa-brands fa-github"></i> GitHub
+                                </a>
+                                <a href="https://your-live-demo-link.com" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">
+                                    <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- ==========================================
+                         PROJECT 4 (EDITABLE)
+                         ========================================== -->
+                    <article class="project-card glass-card reveal" data-category="excel">
+                        <div class="project-img-box">
+                            <!-- YOUR UPLOADED SCREENSHOT 4 -->
+                            <img src="images/project4.png" alt="Project 4 Screenshot" loading="lazy">
+                            <div class="project-overlay">
+                                <button class="btn-preview" data-img="images/project4.png" title="View Full Screenshot">
+                                    <i class="fa-solid fa-expand"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <div class="project-tools">
+                                <span>Tableau</span>
+                                <span>Data Storytelling</span>
+                                <span>LOD</span>
+                            </div>
+                            <h3 class="project-title">Global Healthcare & Hospital Readmission Tracker</h3>
+                            <p class="project-desc">
+                                Designed an interactive Tableau dashboard visualizing patient admission trends, department occupancy, and 30-day readmission drivers across 25 hospitals.
+                            </p>
+                            <div class="project-insight">
+                                <i class="fa-solid fa-bolt"></i>
+                                <span><strong>Key Insight:</strong> Post-discharge follow-up gaps accounted for 31% of readmissions, guiding new nurse outreach scheduling.</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/yourusername/project4" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
+                                    <i class="fa-brands fa-github"></i> GitHub
+                                </a>
+                                <a href="https://your-live-demo-link.com" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">
+                                    <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- ==========================================
+                         PROJECT 5 (EDITABLE)
+                         ========================================== -->
+                    <article class="project-card glass-card reveal" data-category="excel">
+                        <div class="project-img-box">
+                            <!-- YOUR UPLOADED SCREENSHOT 5 -->
+                            <img src="images/project5.png" alt="Project 5 Screenshot" loading="lazy">
+                            <div class="project-overlay">
+                                <button class="btn-preview" data-img="images/project5.png" title="View Full Screenshot">
+                                    <i class="fa-solid fa-expand"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <div class="project-tools">
+                                <span>Excel</span>
+                                <span>Power Query</span>
+                                <span>Pivot Tables</span>
+                            </div>
+                            <h3 class="project-title">Financial Budget Variance & Forecasting Model</h3>
+                            <p class="project-desc">
+                                Automated monthly P&L variance reporting in Excel using Power Query, XLOOKUP, and dynamic slicers to compare actual vs. budgeted department spend.
+                            </p>
+                            <div class="project-insight">
+                                <i class="fa-solid fa-bolt"></i>
+                                <span><strong>Key Insight:</strong> Reduced manual reporting time by 6 hours per week and uncovered $120K in redundant SaaS licensing spend.</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/yourusername/project5" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
+                                    <i class="fa-brands fa-github"></i> GitHub
+                                </a>
+                                <a href="https://your-live-demo-link.com" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">
+                                    <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- ==========================================
+                         PROJECT 6 (EDITABLE)
+                         ========================================== -->
+                    <article class="project-card glass-card reveal" data-category="powerbi">
+                        <div class="project-img-box">
+                            <!-- YOUR UPLOADED SCREENSHOT 6 -->
+                            <img src="images/project6.png" alt="Project 6 Screenshot" loading="lazy">
+                            <div class="project-overlay">
+                                <button class="btn-preview" data-img="images/project6.png" title="View Full Screenshot">
+                                    <i class="fa-solid fa-expand"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <div class="project-tools">
+                                <span>Power BI</span>
+                                <span>Power Query</span>
+                                <span>HR Analytics</span>
+                            </div>
+                            <h3 class="project-title">HR Workforce Attrition & Diversity Analytics</h3>
+                            <p class="project-desc">
+                                Created a multi-page Power BI workforce report tracking employee attrition rates, tenure distribution, salary equity, and department satisfaction scores.
+                            </p>
+                            <div class="project-insight">
+                                <i class="fa-solid fa-bolt"></i>
+                                <span><strong>Key Insight:</strong> Employees without promotions within 3 years showed 2.5x higher turnover, prompting revised career-pathing KPIs.</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/yourusername/project6" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
+                                    <i class="fa-brands fa-github"></i> GitHub
+                                </a>
+                                <a href="https://your-live-demo-link.com" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">
+                                    <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- ==========================================
+                         PROJECT 7 (EDITABLE)
+                         ========================================== -->
+                    <article class="project-card glass-card reveal" data-category="python">
+                        <div class="project-img-box">
+                            <!-- YOUR UPLOADED SCREENSHOT 7 -->
+                            <img src="images/project7.png" alt="Project 7 Screenshot" loading="lazy">
+                            <div class="project-overlay">
+                                <button class="btn-preview" data-img="images/project7.png" title="View Full Screenshot">
+                                    <i class="fa-solid fa-expand"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <div class="project-tools">
+                                <span>Python</span>
+                                <span>Seaborn</span>
+                                <span>RFM Analysis</span>
+                            </div>
+                            <h3 class="project-title">Marketing Campaign ROI & RFM Segmentation</h3>
+                            <p class="project-desc">
+                                Performed Recency, Frequency, Monetary (RFM) customer segmentation and A/B test evaluation in Python across 150K digital marketing campaign records.
+                            </p>
+                            <div class="project-insight">
+                                <i class="fa-solid fa-bolt"></i>
+                                <span><strong>Key Insight:</strong> Reallocating ad spend toward top 2 RFM customer segments boosted campaign ROAS by 24%.</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/yourusername/project7" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
+                                    <i class="fa-brands fa-github"></i> GitHub
+                                </a>
+                                <a href="https://your-live-demo-link.com" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">
+                                    <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             5. EDUCATION & CERTIFICATIONS SECTION
+             ========================================== -->
+        <section id="education" class="education section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag">Academic & Credentials</span>
+                    <h2 class="section-title">Education & <span class="gradient-text">Certifications</span></h2>
+                </div>
+
+                <div class="edu-cert-grid">
+                    <!-- EDUCATION COLUMN -->
+                    <div class="edu-column reveal">
+                        <h3 class="column-heading"><i class="fa-solid fa-graduation-cap"></i> Education</h3>
+                        
+                        <div class="timeline">
+                            <!-- EDIT EDUCATION ITEM 1 -->
+                            <div class="timeline-item glass-card">
+                                <span class="timeline-date">2020 – 2024</span>
+                                <h4>Bachelor of Science in Data Science / Computer Science</h4>
+                                <p class="timeline-org">University Name, City</p>
+                                <p class="timeline-desc">Relevant Coursework: Statistical Inference, Database Management Systems (SQL), Data Mining, Linear Algebra, and Business Analytics.</p>
+                            </div>
+
+                            <!-- EDIT EDUCATION ITEM 2 (OR REMOVE IF NOT NEEDED) -->
+                            <div class="timeline-item glass-card">
+                                <span class="timeline-date">2018 – 2020</span>
+                                <h4>Higher Secondary Education (Mathematics & Statistics)</h4>
+                                <p class="timeline-org">School / College Name, City</p>
+                                <p class="timeline-desc">Graduated with honors in Mathematics, Statistics, and Economics.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- CERTIFICATIONS COLUMN -->
+                    <div class="cert-column reveal">
+                        <h3 class="column-heading"><i class="fa-solid fa-certificate"></i> Certifications</h3>
+                        
+                        <div class="cert-list">
+                            <!-- EDIT CERTIFICATION 1 -->
+                            <div class="cert-card glass-card">
+                                <div class="cert-icon"><i class="fa-brands fa-microsoft"></i></div>
+                                <div class="cert-info">
+                                    <h4>Microsoft Certified: Power BI Data Analyst Associate (PL-300)</h4>
+                                    <p>Microsoft • Issued 2025</p>
+                                </div>
+                            </div>
+
+                            <!-- EDIT CERTIFICATION 2 -->
+                            <div class="cert-card glass-card">
+                                <div class="cert-icon"><i class="fa-brands fa-google"></i></div>
+                                <div class="cert-info">
+                                    <h4>Google Data Analytics Professional Certificate</h4>
+                                    <p>Google / Coursera • Issued 2024</p>
+                                </div>
+                            </div>
+
+                            <!-- EDIT CERTIFICATION 3 -->
+                            <div class="cert-card glass-card">
+                                <div class="cert-icon"><i class="fa-solid fa-database"></i></div>
+                                <div class="cert-info">
+                                    <h4>SQL for Data Science & Advanced Analytics</h4>
+                                    <p>DataCamp / HackerRank • Issued 2024</p>
+                                </div>
+                            </div>
+
+                            <!-- EDIT CERTIFICATION 4 -->
+                            <div class="cert-card glass-card">
+                                <div class="cert-icon"><i class="fa-brands fa-python"></i></div>
+                                <div class="cert-info">
+                                    <h4>Python for Data Science, AI & Development</h4>
+                                    <p>IBM • Issued 2024</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             6. RESUME CALLOUT SECTION
+             ========================================== -->
+        <section id="resume" class="resume-banner section">
+            <div class="container">
+                <div class="resume-box glass-card reveal">
+                    <div class="resume-text">
+                        <span class="section-tag">Curriculum Vitae</span>
+                        <h2>Want a Detailed Overview of My Experience?</h2>
+                        <p>Download my full ATS-friendly resume in PDF format to review my complete technical stack, project metrics, and academic background.</p>
+                    </div>
+                    <div class="resume-action">
+                        <!-- USES resume.pdf IN ROOT DIRECTORY -->
+                        <a href="resume.pdf" download="Your_Name_Data_Analyst_Resume.pdf" class="btn btn-primary btn-lg">
+                            <i class="fa-solid fa-file-pdf"></i> Download Resume (PDF)
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             7. CONTACT SECTION
+             ========================================== -->
+        <section id="contact" class="contact section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag">Get In Touch</span>
+                    <h2 class="section-title">Let's <span class="gradient-text">Connect</span></h2>
+                    <p class="section-desc">Interested in discussing a Data Analyst opportunity or collaborating on a data project? Feel free to reach out.</p>
+                </div>
+
+                <div class="contact-grid">
+                    <!-- DIRECT CONTACT CARDS -->
+                    <div class="contact-info reveal">
+                        <!-- EDIT YOUR EMAIL -->
+                        <a href="mailto:your.email@example.com" class="contact-card glass-card">
+                            <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+                            <div>
+                                <h4>Email Me</h4>
+                                <p>your.email@example.com</p>
+                            </div>
+                            <i class="fa-solid fa-arrow-up-right-from-square link-arrow"></i>
+                        </a>
+
+                        <!-- EDIT YOUR LINKEDIN -->
+                        <a href="https://linkedin.com/in/yourprofile" target="_blank" rel="noopener noreferrer" class="contact-card glass-card">
+                            <div class="contact-icon"><i class="fa-brands fa-linkedin-in"></i></div>
+                            <div>
+                                <h4>LinkedIn</h4>
+                                <p>linkedin.com/in/yourprofile</p>
+                            </div>
+                            <i class="fa-solid fa-arrow-up-right-from-square link-arrow"></i>
+                        </a>
+
+                        <!-- EDIT YOUR GITHUB -->
+                        <a href="https://github.com/yourusername" target="_blank" rel="noopener noreferrer" class="contact-card glass-card">
+                            <div class="contact-icon"><i class="fa-brands fa-github"></i></div>
+                            <div>
+                                <h4>GitHub</h4>
+                                <p>github.com/bhumi</p>
+                            </div>
+                            <i class="fa-solid fa-arrow-up-right-from-square link-arrow"></i>
+                        </a>
+                    </div>
+
+                    <!-- INTERACTIVE MESSAGE FORM (Opens user's email client with pre-filled details) -->
+                    <form class="contact-form glass-card reveal" id="contact-form">
+                        <h3>Send a Direct Message</h3>
+                        <div class="form-group">
+                            <label for="sender-name">Your Name</label>
+                            <input type="text" id="sender-name" placeholder="Jane Doe" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="sender-email">Your Email</label>
+                            <input type="email" id="sender-email" placeholder="bhumibhumidk@gmail.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="sender-message">Message</label>
+                            <textarea id="sender-message" rows="4" placeholder="Hi, I came across your Data Analyst portfolio and would love to connect..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">
+                            <i class="fa-solid fa-paper-plane"></i> Send Message
+                        </button>
+                        <p class="form-status" id="form-status"></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ==========================================
+         FOOTER
+         ========================================== -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <!-- EDIT YOUR NAME IN COPYRIGHT -->
+            <p>&copy; <span id="current-year"></span> <strong>Bhumi</strong>. Built with HTML, CSS & JavaScript.</p>
+            <div class="footer-links">
+                <a href="#home">Back to Top <i class="fa-solid fa-arrow-up"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- IMAGE LIGHTBOX MODAL FOR PROJECT SCREENSHOTS -->
+    <div class="lightbox" id="lightbox">
+        <span class="lightbox-close" id="lightbox-close">&times;</span>
+        <img class="lightbox-img" id="lightbox-img" src="" alt="Full Project Dashboard Preview">
+    </div>
+
+    <!-- Link to Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
